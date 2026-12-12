@@ -58,6 +58,13 @@ Desenvolvedor Front-End de 20 anos, apaixonado por construir experiências web *
 ## 📊 GitHub Analytics
 
 <div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="glancecard/profile-dark.svg">
+  <img src="glancecard/profile-light.svg" width="880" alt="Atividade de BrianMunizSilveira no GitHub">
+</picture><br>
+<sub>Feito com <a href="https://github.com/gfazioli/glancecard">glancecard</a> · atualizado diariamente</sub>
+
+  <br><br>
   
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=BrianMunizSilveira&theme=github-dark-blue&background=0A0F1F&hide_border=true&stroke=FFFFFF&ring=22D3EE&fire=7C5CFF&currStreakNum=FFFFFF" alt="GitHub Streak" />
 
