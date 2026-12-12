@@ -33,6 +33,8 @@ Fora do código, sou speedcuber (recorde pessoal de 12,30s) e leitor ávido — 
 
 ### Aprenda Cirílico
 
+<a href="https://alfabeto-cirilico.vercel.app/"><img src="assets/aprenda-cirilico.jpg" alt="Screenshot do Aprenda Cirílico" width="880"></a>
+
 Aplicação interativa para aprender o alfabeto cirílico de forma prática e visual, voltada a estudantes de russo, ucraniano, búlgaro e outras línguas eslavas.
 
 - Flashcards, modo de prática e quiz com pontuação
@@ -43,7 +45,9 @@ Aplicação interativa para aprender o alfabeto cirílico de forma prática e vi
 
 ### Estante Virtual
 
-Sistema de curadoria literária pessoal, com acervo de 39 obras e 37 resenhas, leitor de metadados e renderização dinâmica de conteúdo sem recarregar a página.
+<a href="https://projeto-estante.vercel.app/"><img src="assets/estante-virtual.jpg" alt="Screenshot da Estante Virtual" width="880"></a>
+
+Sistema de curadoria literária pessoal, com acervo de 40 obras e 38 resenhas, leitor de metadados e renderização dinâmica de conteúdo sem recarregar a página.
 
 - Busca, filtros e categorização do acervo
 - Modo escuro e interface responsiva
@@ -52,6 +56,8 @@ Sistema de curadoria literária pessoal, com acervo de 39 obras e 37 resenhas, l
 `HTML5` `CSS3` `JavaScript` · [Demo](https://projeto-estante.vercel.app/) · [Código](https://github.com/BrianMunizSilveira/projeto_estante)
 
 ### Portfólio Pessoal
+
+<a href="https://portfolio-brianmuniz.vercel.app/"><img src="assets/portfolio.jpg" alt="Screenshot do Portfólio Pessoal" width="880"></a>
 
 Meu site portfólio, que reúne meus projetos e informações profissionais, incluindo aplicações que consomem APIs externas, como um app de clima em tempo real.
 
