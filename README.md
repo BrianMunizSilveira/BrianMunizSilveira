@@ -1,80 +1,105 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="60" height="60" />
-  
-  # Olá, eu sou o Brian Muniz! 
-  
-  **Desenvolvedor Front-End | Criador de Interfaces Dinâmicas | Speedcuber & Leitor Ávido**
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brian-muniz-silveira-220367297/)
-  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brian.muniz.silveira@gmail.com)
-  [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BrianMunizSilveira)
-</div>
 
----
+# Brian Muniz Silveira
 
-## 🚀 Sobre Mim
+**Desenvolvedor Front-End · React e interfaces acessíveis**
 
-Desenvolvedor Front-End de 20 anos, apaixonado por construir experiências web **rápidas, acessíveis e visualmente envolventes**. Atualmente, estou aprofundando meus conhecimentos no ecossistema **React** e suas bibliotecas complementares, em busca de oportunidades que unam **código limpo** a **impacto real**.
+Guarulhos, SP · Aberto a oportunidades
 
-- 🎯 **Foco atual:** React, TypeScript, Next.js e otimização de performance.
-- ⚡ **Fora do código:** Speedcuber (recorde pessoal: 12,30s) e leitor ávido.
-- 📚 **Livro favorito:** *O Assassinato e Outras Histórias* (Anton Tchekhov).
-- 🔍 **Mentalidade:** Curiosidade contínua e aprendizado constante.
-
----
-
-## 💻 Projetos Destacados
-
-| Projeto | Descrição | Tecnologias | Links |
-| :--- | :--- | :--- | :--- |
-| **Portfólio Pessoal** | Meu site portfólio com projetos e informações profissionais. | `HTML5` `CSS3` `JavaScript` `Vercel` | [🌐 Demo](https://portfolio-brianmuniz.vercel.app/) • [📂 Código](https://github.com/BrianMunizSilveira/meu-repositorio) |
-| **Aprenda Cirílico** | Aplicativo interativo para aprendizado do alfabeto cirílico. | `React` `JavaScript` `CSS Modules` | [🌐 Demo](https://alfabeto-cirilico.vercel.app/) • [📂 Código](https://github.com/brianmunizsilveira/alfabeto-cirilico) |
-| **InDecor Landing Page** | Landing page responsiva para empresa de decoração. | `HTML5` `CSS3` `JavaScript` `GitHub Pages` | [🌐 Demo](https://brianmunizsilveira.github.io/InDecor-Landing-Page/) • [📂 Código](https://github.com/brianmunizsilveira/InDecor-Landing-Page) |
-
----
-
-## 🛠️ Tecnologias e Ferramentas
-
-<div align="center">
-  
-  **Frontend**
-  <br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" alt="Frontend Skills" />
-  
-  **Ferramentas**
-  <br>
-  <img src="https://skillicons.dev/icons?i=vercel,netlify,git,github,vscode,figma" alt="Tools" />
-
-  **Conceitos Fundamentais**
-  <br>
-  <img alt="Design Responsivo" src="https://img.shields.io/badge/Design%20Responsivo-007ACC.svg?style=flat-square">
-  <img alt="Acessibilidade" src="https://img.shields.io/badge/Acessibilidade-000000.svg?style=flat-square">
-  <img alt="SEO Básico" src="https://img.shields.io/badge/SEO%20Básico-4285F4.svg?style=flat-square">
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-brianmuniz.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brian-muniz-silveira-220367297/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brian.muniz.silveira@gmail.com)
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
+## Sobre
+
+Desenvolvedor Front-End focado em construir experiências web **rápidas, responsivas e acessíveis**, com atenção a código limpo e à experiência de quem usa.
+
+- Interfaces mobile-first com HTML semântico e boas práticas de acessibilidade
+- Componentização com React e JavaScript moderno (ES6+)
+- Consumo de APIs REST e manipulação de dados assíncronos
+- Cuidado com performance, SEO básico e design responsivo
+
+Atualmente estou **estudando Python** pelo Curso em Vídeo, expandindo minha base além do front-end. **TypeScript e Next.js** são meus próximos passos planejados.
+
+Fora do código, sou speedcuber (recorde pessoal de 12,30s) e leitor ávido — meu livro favorito é *O Assassinato e Outras Histórias*, de Anton Tchekhov.
+
+---
+
+## Projetos em destaque
+
+### Aprenda Cirílico
+
+Aplicação interativa para aprender o alfabeto cirílico de forma prática e visual, voltada a estudantes de russo, ucraniano, búlgaro e outras línguas eslavas.
+
+- Flashcards, modo de prática e quiz com pontuação
+- Áudio de pronúncia das letras, com fallback de síntese de voz
+- Filtros, modo aleatório e design responsivo
+
+`React` `JavaScript` `CSS3` `Vercel` · [Demo](https://alfabeto-cirilico.vercel.app/) · [Código](https://github.com/BrianMunizSilveira/Alfabeto-Cirilico)
+
+### Estante Virtual
+
+Sistema de curadoria literária pessoal, com acervo de 39 obras e 37 resenhas, leitor de metadados e renderização dinâmica de conteúdo sem recarregar a página.
+
+- Busca, filtros e categorização do acervo
+- Modo escuro e interface responsiva
+- Dados estruturados em JSON
+
+`HTML5` `CSS3` `JavaScript` · [Demo](https://projeto-estante.vercel.app/) · [Código](https://github.com/BrianMunizSilveira/projeto_estante)
+
+### Portfólio Pessoal
+
+Meu site portfólio, que reúne meus projetos e informações profissionais, incluindo aplicações que consomem APIs externas, como um app de clima em tempo real.
+
+- Tema claro/escuro conforme a preferência do visitante
+- Acessibilidade seguindo padrões WCAG
+- Foco em performance e carregamento rápido
+
+`HTML5` `CSS3` `JavaScript` `Vercel` · [Demo](https://portfolio-brianmuniz.vercel.app/) · [Código](https://github.com/BrianMunizSilveira/meu-repositorio)
+
+---
+
+## Tecnologias
 
 <div align="center">
+
+**Uso no dia a dia**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,git,github,figma,vercel" alt="HTML, CSS, JavaScript, React, Tailwind, Git, GitHub, Figma e Vercel" />
+
+**Estudando agora**
+
+<img src="https://skillicons.dev/icons?i=py" alt="Python" />
+
+**Estudo futuro**
+
+<img src="https://skillicons.dev/icons?i=ts,nextjs" alt="TypeScript e Next.js" />
+
+</div>
+
+---
+
+## Atividade no GitHub
+
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="glancecard/profile-dark.svg">
   <img src="glancecard/profile-light.svg" width="880" alt="Atividade de BrianMunizSilveira no GitHub">
 </picture><br>
 <sub>Feito com <a href="https://github.com/gfazioli/glancecard">glancecard</a> · atualizado diariamente</sub>
 
-  <br><br>
-  
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BrianMunizSilveira&theme=github-dark-blue&background=0A0F1F&hide_border=true&stroke=FFFFFF&ring=22D3EE&fire=7C5CFF&currStreakNum=FFFFFF" alt="GitHub Streak" />
-
-  <br><br>
-  
-  [![Wakatime](https://wakatime.com/badge/user/04f9d9f5-78d5-4252-bb42-c13048cc1271.svg)](https://wakatime.com/@04f9d9f5-78d5-4252-bb42-c13048cc1271)
-  
 </div>
 
 ---
+
+## Contato
+
+Aberto a oportunidades em desenvolvimento front-end. O melhor caminho é pelo [LinkedIn](https://www.linkedin.com/in/brian-muniz-silveira-220367297/) ou pelo e-mail [brian.muniz.silveira@gmail.com](mailto:brian.muniz.silveira@gmail.com).
 
 <div align="center">
   <i>"So say we all!"</i> – William Adama
