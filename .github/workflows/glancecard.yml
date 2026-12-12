@@ -17,4 +17,6 @@ jobs:
       - uses: gfazioli/glancecard@v1
         with:
           profile: BrianMunizSilveira
+          repos: |
+            BrianMunizSilveira/projeto_estante
           time-zone: America/Sao_Paulo
