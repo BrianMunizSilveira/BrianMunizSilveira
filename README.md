@@ -75,11 +75,11 @@ Meu site portfólio, que reúne meus projetos e informações profissionais, inc
 
 **Uso no dia a dia**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,git,github,figma,vercel" alt="HTML, CSS, JavaScript, React, Tailwind, Git, GitHub, Figma e Vercel" />
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,figma,vercel" alt="HTML, CSS, JavaScript, Git, GitHub, Figma e Vercel" />
 
 **Estudando agora**
 
-<img src="https://skillicons.dev/icons?i=py" alt="Python" />
+<img src="https://skillicons.dev/icons?i=react,tailwind,py" alt="React, Tailwind e Python" />
 
 **Estudo futuro**
 
