@@ -19,4 +19,5 @@ jobs:
           profile: BrianMunizSilveira
           repos: |
             BrianMunizSilveira/projeto_estante
+            BrianMunizSilveira/cursoemvideo-python
           time-zone: America/Sao_Paulo
