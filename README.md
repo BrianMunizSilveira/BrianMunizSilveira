@@ -80,6 +80,8 @@ Meu site portfólio, que reúne meus projetos e informações profissionais, inc
 **Estudando agora**
 
 <img src="https://skillicons.dev/icons?i=react,tailwind,py" alt="React, Tailwind e Python" />
+<br>
+<sub>Python na prática: <a href="https://github.com/BrianMunizSilveira/cursoemvideo-python">cursoemvideo-python</a> — exercícios e códigos das aulas versionados</sub>
 
 **Estudo futuro**
 
