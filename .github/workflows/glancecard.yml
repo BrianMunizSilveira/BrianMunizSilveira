@@ -20,4 +20,5 @@ jobs:
           repos: |
             BrianMunizSilveira/projeto_estante
             BrianMunizSilveira/cursoemvideo-python
+            BrianMunizSilveira/Alfabeto-Cirilico
           time-zone: America/Sao_Paulo
