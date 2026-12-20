@@ -2,12 +2,12 @@
 
 # Brian Muniz Silveira
 
-**Desenvolvedor Front-End · React e interfaces acessíveis**
+**Desenvolvedor Front-End · Interfaces acessíveis**
 
 Guarulhos, SP · Aberto a oportunidades
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-brianmuniz.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brian-muniz-silveira-220367297/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brian-muniz-silveira/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brian.muniz.silveira@gmail.com)
 
 </div>
@@ -19,11 +19,11 @@ Guarulhos, SP · Aberto a oportunidades
 Desenvolvedor Front-End focado em construir experiências web **rápidas, responsivas e acessíveis**, com atenção a código limpo e à experiência de quem usa.
 
 - Interfaces mobile-first com HTML semântico e boas práticas de acessibilidade
-- Componentização com React e JavaScript moderno (ES6+)
+- JavaScript em evolução constante, aplicado nos projetos abaixo
 - Consumo de APIs REST e manipulação de dados assíncronos
 - Cuidado com performance, SEO básico e design responsivo
 
-Atualmente estou **estudando Python** pelo Curso em Vídeo, expandindo minha base além do front-end. **TypeScript e Next.js** são meus próximos passos planejados.
+Atualmente estou **aprofundando JavaScript** e **estudando React, Tailwind e Python** (este pelo Curso em Vídeo). **TypeScript e Next.js** são meus próximos passos planejados.
 
 Fora do código, sou speedcuber (recorde pessoal de 12,30s) e leitor ávido — meu livro favorito é *O Assassinato e Outras Histórias*, de Anton Tchekhov.
 
@@ -107,7 +107,7 @@ Meu site portfólio, que reúne meus projetos e informações profissionais, inc
 
 ## Contato
 
-Aberto a oportunidades em desenvolvimento front-end. O melhor caminho é pelo [LinkedIn](https://www.linkedin.com/in/brian-muniz-silveira-220367297/) ou pelo e-mail [brian.muniz.silveira@gmail.com](mailto:brian.muniz.silveira@gmail.com).
+Aberto a oportunidades em desenvolvimento front-end. O melhor caminho é pelo [LinkedIn](https://www.linkedin.com/in/brian-muniz-silveira/) ou pelo e-mail [brian.muniz.silveira@gmail.com](mailto:brian.muniz.silveira@gmail.com).
 
 <div align="center">
   <i>"So say we all!"</i> – William Adama
