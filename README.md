@@ -47,7 +47,7 @@ Aplicação interativa para aprender o alfabeto cirílico de forma prática e vi
 
 <a href="https://projeto-estante.vercel.app/"><img src="assets/estante-virtual.jpg" alt="Screenshot da Estante Virtual" width="880"></a>
 
-Sistema de curadoria literária pessoal, com acervo de 40 obras e 38 resenhas, leitor de metadados e renderização dinâmica de conteúdo sem recarregar a página.
+Sistema de curadoria literária pessoal, com acervo de 41 obras e 39 resenhas, leitor de metadados e renderização dinâmica de conteúdo sem recarregar a página.
 
 - Busca, filtros e categorização do acervo
 - Modo escuro e interface responsiva
